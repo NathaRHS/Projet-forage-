@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavadrano CRM</title>
+    <style>
+        :root{--paper:#fffdf8;--ink:#17241f;--muted:#617069;--teal:#1f7a6f;--line:rgba(23,36,31,.12)}
+        *{box-sizing:border-box}
+        body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(135deg,#efe4d5,#e5efe8 50%,#f8f4eb)}
+        .shell{max-width:1180px;margin:0 auto;padding:28px}
+        .hero{padding:30px;border-radius:28px;background:rgba(255,253,248,.86);border:1px solid var(--line);box-shadow:0 18px 40px rgba(23,36,31,.12);margin-bottom:18px}
+        .hero small{display:block;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);margin-bottom:10px}
+        .hero h1{margin:0;font-size:clamp(34px,6vw,60px);line-height:.95}
+        .hero p{margin:14px 0 0;color:var(--muted);line-height:1.6;max-width:58ch}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+        .card{display:block;padding:20px 18px;border-radius:22px;text-decoration:none;background:rgba(255,253,248,.86);border:1px solid var(--line);color:var(--ink);box-shadow:0 12px 24px rgba(23,36,31,.08)}
+        .card:hover{transform:translateY(-2px);transition:.15s ease}
+        .card strong{display:block;font-size:20px;margin-bottom:8px}
+        .card span{display:block;color:var(--muted);line-height:1.5}
+        @media (max-width:720px){.shell{padding:18px}}
+    </style>
+    <link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<main class="shell">
+    <section class="hero">
+        <small>Pages CRUD separees</small>
+        <h1>Lavadrano</h1>
+        <p>Chaque entite dispose maintenant de sa propre page CRUD. Commence par les referentiels, puis les relations.</p>
+    </section>
+
+    <section class="grid">
+        <a class="card" href="/dashboard"><strong>Dashboard</strong><span>Vue synthétique sur les indicateurs et les statuts.</span></a>
+        <a class="card" href="/clients"><strong>Clients</strong><span>Referentiel simple des clients et leurs coordonnees.</span></a>
+        <a class="card" href="/demandes"><strong>Demandes</strong><span>Client, lieu, distance et date d'appel.</span></a>
+        <a class="card" href="/types-devis"><strong>Types Devis</strong><span>Referentiel des categories de devis.</span></a>
+        <a class="card" href="/devis"><strong>Devis</strong><span>Association demande, type et date de devis.</span></a>
+        <a class="card" href="/details-devis"><strong>Details Devis</strong><span>Lignes descriptives et montants d'un devis.</span></a>
+        <a class="card" href="/chiffre-affaire"><strong>Chiffre Affaire</strong><span>Somme des montants de tous les details de devis.</span></a>
+        <a class="card" href="/statuts"><strong>Statuts</strong><span>Referentiel partage entre demandes et devis.</span></a>
+        <a class="card" href="/couleurs"><strong>Couleurs</strong><span>Seuils de couleur selon la duree arrondie entre statuts.</span></a>
+        <a class="card" href="/demande-statuts"><strong>Demande Statuts</strong><span>Historique de statut sur une demande.</span></a>
+        <a class="card" href="/suivis-client"><strong>Suivis Client</strong><span>Trace des suivis client rattaches a une demande.</span></a>
+        <a class="card" href="/heures-fiasana"><strong>Heures Fiasana</strong><span>Saisie des heures d'entree et de sortie.</span></a>
+    </section>
+</main>
+</body>
+</html>

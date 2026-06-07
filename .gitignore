@@ -1,0 +1,49 @@
+# Build outputs
+target/
+*.class
+*.war
+*.ear
+*.jar
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# VS Code Java metadata
+.classpath
+.project
+.settings/
+bin/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-*.local.properties
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo

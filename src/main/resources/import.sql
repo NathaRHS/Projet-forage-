@@ -1,0 +1,2 @@
+-- Seed desactive.
+-- Le projet a ete bascule vers le domaine demande/devis.

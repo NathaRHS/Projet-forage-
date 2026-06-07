@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd"
+             version="2.2">
+
+    <persistence-unit name="test-unit">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <class>com.example.app.entity.Client</class>
+        <class>com.example.app.entity.Demande</class>
+        <class>com.example.app.entity.TypeDevis</class>
+        <class>com.example.app.entity.Devis</class>
+        <class>com.example.app.entity.DetailDevis</class>
+        <class>com.example.app.entity.Statut</class>
+        <class>com.example.app.entity.DemandeStatut</class>
+        <class>com.example.app.entity.SuiviClient</class>
+        <class>com.example.app.entity.HeureFiasana</class>
+        <class>com.example.app.entity.Couleur</class>
+        <class>com.example.app.entity.Parametre</class>
+
+        <properties>
+            <property name="javax.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/school"/>
+            <property name="javax.persistence.jdbc.user" value="root"/>
+            <property name="javax.persistence.jdbc.password" value="tiger"/>
+            <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
